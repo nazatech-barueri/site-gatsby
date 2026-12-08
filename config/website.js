@@ -1,5 +1,6 @@
 module.exports = {
   pathPrefix: "/",
+  url: "https://www.nazarenobarueri.com.br",
   title: "Igreja do Nazareno Central de Barueri",
   titleAlt: "Igreja do Nazareno Central de Barueri",
   description:
